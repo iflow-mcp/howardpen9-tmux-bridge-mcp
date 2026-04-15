@@ -1,13 +1,11 @@
 {
-  "name": "tmux-bridge-mcp",
+  "name": "@iflow-mcp/howardpen9-tmux-bridge-mcp",
   "version": "0.3.0",
   "description": "Standalone MCP server + CLI adapters for cross-pane AI agent communication via tmux",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "tmux-bridge": "dist/cli.js",
-    "tmux-bridge-mcp": "dist/cli.js",
-    "kimi-tmux": "dist/kimi-adapter.js"
+    "iflow-mcp_howardpen9-tmux-bridge-mcp": "dist/index.js"
   },
   "scripts": {
     "build": "tsc",
